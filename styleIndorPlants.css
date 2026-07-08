@@ -35,11 +35,7 @@ p{
     padding-left: 8px;
     padding-right: 8px;
 }
-#dropDownList{
-    width: 60wv;
-    display: flex;
-    justify-content: space-around;
-}
+
 .menu{
     padding-left: 15px;
     padding-right: 15px;
