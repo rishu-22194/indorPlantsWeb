@@ -1,4 +1,7 @@
 /*---------------------------style file for indor plants website----------------------------*/
+body{
+    background-color: rgb(27, 58, 47);
+}
 /*navigation bar styling*/
 #navBar{
     width:100vw;
@@ -13,12 +16,13 @@
     height: 10vh;
 
     display: flex;
-    justify-content: space-around;
+    /* justify-content: space-around; */
 
     background-color:rgb(27, 58, 47);
 }
+
 #part1{
-    justify-content: center;
+    /* justify-content: center; */
 
 }
 p{
@@ -30,6 +34,11 @@ p{
     
     padding-left: 8px;
     padding-right: 8px;
+}
+#dropDownList{
+    width: 60wv;
+    display: flex;
+    justify-content: space-around;
 }
 .menu{
     padding-left: 15px;
@@ -66,6 +75,20 @@ p{
 .contentText{
     /* border:2px solid white; */
 }
+#orderNow{
+    width:150px;
+    height:30px;
+
+    border-radius: 30px;
+    background-color: rgb(247, 100, 47);
+
+    font-weight: bold;
+    color: aliceblue;
+}
+#orderNow:hover{
+    transform: scale(1.09);
+    transition: 0.4s ease;
+}
 #pic{
     
     height: 80vh;
@@ -77,4 +100,9 @@ p{
 
     border-radius: 50% 50% 0 0;
     background-color:azure;
+}
+
+/* Mdeia queries*/
+@media (max-width:1000px) {
+    
 }
