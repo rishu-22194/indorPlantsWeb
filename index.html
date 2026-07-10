@@ -2,47 +2,59 @@
     <!--head of the website indor plants-->
     <head>
         <title>Indor Plants</title>
-        <style src="JSindorPlants.js" defer></style>
+        <script src="JSindorPlants.js" defer></script>
         <link rel="stylesheet" href="styleIndorPlants.css">
 
         <!-- Font Awesome CDN -->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+          <script src="https://kit.fontawesome.com/dba16ac9d3.js" crossorigin="anonymous" defer></script>
+        
 
     </head>
 
     <!--body of the website indor plants-->
     <body>
         <!--navigation container-->
-        <div id="navBar" class="navBarElem">
 
-            <div id="part1" class="navParts outerPart">
+        <div id="navBar" class="navBar">
+
+            <!--logo part (First part)-->
+            <div id="part1" class="navBarElems navParts">
                 <img src="plant2.png" width="35%">
                 <p style="white-space: nowrap;">Plants Avenue</p>
             </div>
 
-            <div class="outerPart"><!--creating a common box-->
+            <p class="icons" id="optionIcon">
+                        <!-- list of options (option) -->
+                        <i class="fa-solid fa-bars"></i>
+            </p>
 
-            <div id="part2" class="navParts">
-                <p class="menu">Home</p>
-                <p class="menu">Shop</p>
-                <p class="menu">About</p>
-                <p class="menu">Blog</p>
-                <p class="menu">Contact</p>
-            </div>
-            <div id="part3" class="navParts">
-                <p class="icons">
-                    <!-- Heart (wishlist) -->
-                    <i class="fa-solid fa-heart"></i>
-                </p>
-                <p class="icons">
-                    <!-- Shopping Cart -->
-                    <i class="fa-solid fa-cart-shopping"></i>
-                </p>
-                <p class="icons">
-                    <!-- User Profile -->
-                    <i class="fa-solid fa-user"></i>
-                </p>
-            </div>
+            <!--creating a common box-->
+            <div class="navParts" id="part2">
+                
+
+            
+                <div id="part21" class="navBarElems">
+                    <p class="menu">Home</p>
+                    <p class="menu">Shop</p>
+                    <p class="menu">About</p>
+                    <p class="menu">Blog</p>
+                    <p class="menu">Contact</p>
+                </div>
+
+                <div id="part22" class="navBarElems">
+                    <p class="icons menu">
+                        <!-- Heart (wishlist) -->
+                        <i class="fa-solid fa-heart"></i>
+                    </p>
+                    <p class="icons menu">
+                        <!-- Shopping Cart -->
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </p>
+                    <p class="icons menu">
+                        <!-- User Profile -->
+                        <i class="fa-solid fa-user"></i>
+                    </p>
+                </div>
             
             </div><!--end of common box-->
 
@@ -51,7 +63,7 @@
         <!--Content Container-->
         <div id="firstPageContainer">
             <div id="textContent">
-                <div><p class="headText" style="margin: 0px; padding: 5px;">Bring the Nature close to you!</p></div>
+                <div><p class="headText" style="margin: 0px; padding: 5px;">Bring the Nature close to you</p></div>
                 <div><p class="contentText" style="margin: 0px; padding: 5px;">Unleash your space with our indoor and rare plants. Experience the calming effect of greenery, right at home.</p></div>
                 <div><button id="orderNow">Order Now <i class="fa-solid fa-arrow-right"></i></button></div>
             </div>

@@ -3,6 +3,8 @@ body{
     background-color: rgb(27, 58, 47);
 }
 /*navigation bar styling*/
+
+/* full navigation bar*/
 #navBar{
     width:100vw;
     height:15vh;
@@ -11,22 +13,32 @@ body{
     justify-content: space-around;
     align-items: center;
     background-color: rgb(27, 58, 47);
+    /* border: 2px solid black; */
 }
+#optionIcon{
+    display: none;
+}
+/* navigation bar is divided into 2 major parts: 1 for logo 2 for options*/
 .navParts{
+    /* border: 2px solid white; */
+    display: flex;
+}
+
+/* all the major divs from logo part and option part are under nav bar elements*/
+.navBarElems{
     height: 10vh;
-
     display: flex;
-    /* justify-content: space-around; */
+    /* border: 1px solid red; */
+}
 
-    background-color:rgb(27, 58, 47);
+/*  decorating option ribbon*/
+#part2{
+    width:60vw;
+    justify-content: space-around;
 }
-.outerPart{
-    display: flex;
-}
-#part1{
-    /* justify-content: center; */
 
-}
+
+/*paragraph decoration*/
 p{
     font-family: sans-serif;
     color: aliceblue;
@@ -102,5 +114,35 @@ p{
 
 /* Mdeia queries*/
 @media (max-width:1000px) {
-    
+    #optionIcon{
+        display: flex;
+    }
+    #part2{
+        z-index: 2;
+        width: 20vw;
+        height:43vh;
+        /* display: block; */
+        position: absolute;
+        right:0px;
+        top:90px;
+        /* bottom:40px; */
+        display: none;
+        align-self: flex-start;
+
+        background-color: rgb(27, 58, 47);
+    }
+    #part21,#part22{ 
+        display: block;
+        height: 24vh;
+        padding-left: 20px;
+        margin-top: 0px;
+    }
+    #part22{
+        height: 16vh;
+        padding-left: 25px;
+    }
+    #part2 .menu{
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
 }
