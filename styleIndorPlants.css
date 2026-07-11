@@ -114,31 +114,38 @@ p{
 
 /* Mdeia queries*/
 @media (max-width:1000px) {
+    #navBar{
+        height:10vh;
+    }
+    #navBar p{
+        font-size: 40px;
+    }
     #optionIcon{
         display: flex;
     }
     #part2{
         z-index: 2;
         width: 20vw;
-        height:43vh;
+        height:27vh;
         /* display: block; */
         position: absolute;
         right:0px;
-        top:90px;
+        top:120px;
         /* bottom:40px; */
         display: none;
         align-self: flex-start;
 
+        box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
         background-color: rgb(27, 58, 47);
     }
     #part21,#part22{ 
         display: block;
-        height: 24vh;
+        height: 16vh;
         padding-left: 20px;
         margin-top: 0px;
     }
     #part22{
-        height: 16vh;
+        height: 9vh;
         padding-left: 25px;
     }
     #part2 .menu{
