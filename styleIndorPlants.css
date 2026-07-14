@@ -1,34 +1,29 @@
 /*---------------------------style file for indor plants website----------------------------*/
 body{
-    background-color: rgb(27, 58, 47);
+    background-color: rgb(180, 211, 200);
 }
 /*navigation bar styling*/
 
 /* full navigation bar*/
 #navBar{
     width:100vw;
-    height:15vh;
+    height:100px;
 
     display: flex;
     justify-content: space-around;
     align-items: center;
     background-color: rgb(27, 58, 47);
-    /* border: 2px solid black; */
 }
-#optionIcon{
-    display: none;
-}
+
 /* navigation bar is divided into 2 major parts: 1 for logo 2 for options*/
 .navParts{
-    /* border: 2px solid white; */
     display: flex;
 }
 
 /* all the major divs from logo part and option part are under nav bar elements*/
 .navBarElems{
-    height: 10vh;
+    height: 70px;
     display: flex;
-    /* border: 1px solid red; */
 }
 
 /*  decorating option ribbon*/
@@ -37,17 +32,22 @@ body{
     justify-content: space-around;
 }
 
-
-/*paragraph decoration*/
-p{
+/*paragraph decoration of navBar*/
+#navBar p{
     font-family: sans-serif;
+    font-size: 20px;
     color: aliceblue;
-    display: flex;
+
     align-items: center;
-    font-size: larger;
+    align-self: center;
     
     padding-left: 8px;
     padding-right: 8px;
+}
+
+/* option icon button*/
+#optionIcon{
+    display: none;
 }
 
 .menu{
@@ -112,25 +112,26 @@ p{
     background-color:azure;
 }
 
-/* Mdeia queries*/
+/*Mdeia queries*/
 @media (max-width:1000px) {
     #navBar{
-        height:10vh;
+        height:100;
     }
     #navBar p{
-        font-size: 40px;
+        display: flex;
+        /* font-size: 40px; */
     }
     #optionIcon{
         display: flex;
     }
     #part2{
         z-index: 2;
-        width: 20vw;
-        height:27vh;
+        width: 150px;
+        height:270px;
         /* display: block; */
         position: absolute;
-        right:0px;
-        top:120px;
+        right:9vw;
+        top:80px;
         /* bottom:40px; */
         display: none;
         align-self: flex-start;
@@ -140,12 +141,13 @@ p{
     }
     #part21,#part22{ 
         display: block;
-        height: 16vh;
+        height: 150px;
         padding-left: 20px;
         margin-top: 0px;
     }
     #part22{
-        height: 9vh;
+        /* background-color: aqua; */
+        height: 120px;
         padding-left: 25px;
     }
     #part2 .menu{
