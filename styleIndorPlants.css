@@ -1,6 +1,9 @@
 /*---------------------------style file for indor plants website----------------------------*/
 body{
-    background-color: rgb(180, 211, 200);
+    background-color: rgb(27, 58, 47);
+}
+body p{
+    color:aliceblue;
 }
 /*navigation bar styling*/
 
@@ -66,7 +69,7 @@ body{
     background-color: rgb(27, 58, 47);
 }
 #textContent{
-    width: 60vh;
+    width: 65vh;
 
     display: flex;
     align-items: center;
@@ -76,7 +79,7 @@ body{
     /* border: 2px solid black; */
 }
 .headText{
-    width:60vh;
+    width:65vh;
     font-size:60px;
 
     font-family: 'Times New Roman', Times, serif;
@@ -102,7 +105,7 @@ body{
 }
 #pic{
     
-    height: 600px;
+    height: 550px;
     width:400px;
 
     display: flex;
